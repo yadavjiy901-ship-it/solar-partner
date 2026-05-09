@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="hi">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dhakad Agro Solar Partner Program</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#eef3ed;
+padding:12px;
+}
+
+.container{
+max-width:500px;
+margin:auto;
+background:#fff;
+padding:20px;
+border-radius:18px;
+box-shadow:0 0 12px rgba(0,0,0,0.1);
+}
+
+.logo{
+text-align:center;
+font-size:28px;
+font-weight:bold;
+color:#1b5e20;
+margin-bottom:10px;
+}
+
+.heading{
+text-align:center;
+font-size:24px;
+font-weight:bold;
+color:#ff9800;
+margin-bottom:12px;
+}
+
+.subtext{
+text-align:center;
+font-size:15px;
+line-height:1.7;
+color:#555;
+margin-bottom:20px;
+}
+
+.notice{
+background:#fff8e1;
+padding:12px;
+border-radius:12px;
+font-size:14px;
+line-height:1.7;
+margin-bottom:18px;
+font-weight:bold;
+color:#444;
+}
+
+.input-box{
+margin-bottom:15px;
+}
+
+label{
+display:block;
+margin-bottom:6px;
+font-weight:bold;
+font-size:14px;
+}
+
+input,select,textarea{
+width:100%;
+padding:12px;
+border:1px solid #ccc;
+border-radius:10px;
+font-size:14px;
+}
+
+.phone-box{
+display:flex;
+align-items:center;
+}
+
+.country-code{
+background:#eee;
+padding:12px;
+border:1px solid #ccc;
+border-radius:10px 0 0 10px;
+font-weight:bold;
+}
+
+.phone-input{
+border-radius:0 10px 10px 0;
+border-left:none;
+}
+
+.btn{
+width:100%;
+padding:15px;
+background:#1b5e20;
+color:#fff;
+border:none;
+border-radius:12px;
+font-size:18px;
+font-weight:bold;
+cursor:pointer;
+margin-top:10px;
+}
+
+.btn:hover{
+background:#2e7d32;
+}
+
+.result{
+margin-top:20px;
+padding:15px;
+background:#e8f5e9;
+border-radius:12px;
+font-size:15px;
+line-height:1.8;
+font-weight:bold;
+color:#1b5e20;
+display:none;
+}
+
+.area-box{
+margin-top:10px;
+background:#f1f8e9;
+padding:10px;
+border-radius:10px;
+font-size:14px;
+font-weight:bold;
+display:none;
+}
+
+.footer{
+text-align:center;
+margin-top:20px;
+font-size:13px;
+color:#666;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<script>
+
+// Desktop Block
+
+if(window.innerWidth > 768){
+
+document.write(`
+
+<div style="
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+font-family:Arial;
+text-align:center;
+padding:20px;
+background:#eef3ed;
+">
+
+<div>
+
+<h1 style="color:red;">
+❌ Desktop Not Supported
+</h1>
+
+<p style="font-size:18px;">
+कृपया इस वेबसाइट को केवल मोबाइल में खोलें।
+</p>
+
+</div>
+
+</div>
+
+`);
+
+}
+
+// Right Click Disable
+
+document.addEventListener('contextmenu',
+event => event.preventDefault());
+
+// Copy Disable
+
+document.addEventListener('copy',
+event => event.preventDefault());
+
+// Cut Disable
+
+document.addEventListener('cut',
+event => event.preventDefault());
+
+// Inspect Shortcut Disable
+
+document.onkeydown = function(e){
+
+if(e.keyCode == 123){
+
+return false;
+
+}
+
+if(e.ctrlKey &&
+e.shiftKey &&
+e.keyCode == 'I'.charCodeAt(0)){
+
+return false;
+
+}
+
+if(e.ctrlKey &&
+e.shiftKey &&
+e.keyCode == 'J'.charCodeAt(0)){
+
+return false;
+
+}
+
+if(e.ctrlKey &&
+e.keyCode == 'U'.charCodeAt(0)){
+
+return false;
+
+}
+
+}
+
+// DevTools Detection
+
+setInterval(function(){
+
+let widthThreshold =
+window.outerWidth - window.innerWidth > 160;
+
+let heightThreshold =
+window.outerHeight - window.innerHeight > 160;
+
+if(widthThreshold || heightThreshold){
+
+document.body.innerHTML = `
+
+<div style="
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+font-family:Arial;
+text-align:center;
+padding:20px;
+background:#fff;
+">
+
+<div>
+
+<h1 style="color:red;">
+⚠️ Security Alert
+</h1>
+
+<p style="font-size:18px;">
+Developer Tools Detected
+</p>
+
+</div>
+
+</div>
+
+`;
+
+}
+
+},1000);
+
+</script>
+
+<div class="container">
+
+<div class="logo">
+☀️ Dhakad Agro Solar Solution
+</div>
+
+<div class="heading">
+🚀 Solar Partner Program
+</div>
+
+<p class="subtext">
+
+क्या आप मंदसौर, नीमच और रतलाम क्षेत्र में Solar Partner बनकर कमाई करना चाहते हैं?<br><br>
+
+लड़कियाँ भी घर बैठे इस काम को कर सकती हैं 💼✨
+
+</p>
+
+<div class="notice">
+
+📢 यह अवसर केवल मंदसौर, नीमच और रतलाम क्षेत्र के लिए उपलब्ध है।<br><br>
+
+✅ आवेदन करने के बाद हमारी टीम 2 से 3 घंटे के अंदर आपसे संपर्क करेगी।<br><br>
+
+⚠️ कृपया सही जानकारी ही भरें।
+
+</div>
+
+<div class="input-box">
+
+<label>👤 पूरा नाम</label>
+
+<input
+type="text"
+id="name"
+placeholder="पूरा नाम लिखें"
+oninput="this.value=this.value.replace(/[^A-Za-z ]/g,'')"
+required>
+
+</div>
+
+<div class="input-box">
+
+<label>📱 मोबाइल नंबर</label>
+
+<div class="phone-box">
+
+<div class="country-code">
++91
+</div>
+
+<input
+type="text"
+id="phone"
+class="phone-input"
+placeholder="मोबाइल नंबर"
+maxlength="10"
+inputmode="numeric"
+oninput="this.value=this.value.replace(/[^0-9]/g,'').slice(0,10)">
+
+</div>
+
+</div>
+
+<div class="input-box">
+
+<label>📧 Email ID</label>
+
+<input
+type="email"
+id="email"
+placeholder="Email ID लिखें">
+
+</div>
+
+<div class="input-box">
+
+<label>📮 पिन कोड</label>
+
+<input
+type="text"
+id="pincode"
+placeholder="पिन कोड"
+maxlength="6"
+inputmode="numeric"
+oninput="this.value=this.value.replace(/[^0-9]/g,'').slice(0,6); if(this.value.length==6){getPincodeData()}">
+
+</div>
+
+<div class="area-box"
+id="areaBox"></div>
+
+<div class="input-box">
+
+<label>🏡 गाँव चुनें</label>
+
+<select id="village">
+
+<option>पहले पिन कोड डालें</option>
+
+</select>
+
+</div>
+
+<div class="input-box">
+
+<label>🏙 जिला</label>
+
+<select id="district">
+
+<option>मंदसौर</option>
+<option>नीमच</option>
+<option>रतलाम</option>
+
+</select>
+
+</div>
+
+<div class="input-box">
+
+<label>📍 तहसील</label>
+
+<select id="tehsil">
+
+<option>मंदसौर</option>
+<option>मल्हारगढ़</option>
+<option>सीतामऊ</option>
+<option>सुवासरा</option>
+<option>गढ़ोठ</option>
+<option>भानपुरा</option>
+<option>शामगढ़</option>
+<option>दलौदा</option>
+
+</select>
+
+</div>
+
+<div class="input-box">
+
+<label>🎓 आपका अनुभव</label>
+
+<select id="knowledge">
+
+<option>कोई अनुभव नहीं</option>
+<option>Solar Knowledge</option>
+<option>Electrical Knowledge</option>
+<option>Marketing Experience</option>
+<option>Sales Experience</option>
+<option>Business Experience</option>
+
+</select>
+
+</div>
+
+<div class="input-box">
+
+<label>📝 अपने बारे में लिखें</label>
+
+<textarea
+id="info"
+rows="4"
+placeholder="अपनी जानकारी लिखें"></textarea>
+
+</div>
+
+<button class="btn"
+onclick="submitForm()">
+
+🚀 Application Submit करें
+
+</button>
+
+<div class="result"
+id="resultBox"></div>
+
+<div class="footer">
+
+Powered By Dhakad Agro Solar Solution
+
+</div>
+
+</div>
+
+<script>
+
+window.getPincodeData = async function(){
+
+let pincode =
+document.getElementById("pincode").value;
+
+if(pincode.length != 6){
+
+return;
+
+}
+
+let response =
+await fetch(
+`https://api.postalpincode.in/pincode/${pincode}`
+);
+
+let data =
+await response.json();
+
+if(data[0].Status != "Success"){
+
+alert("❌ Invalid Pincode");
+
+return;
+
+}
+
+let postOffices =
+data[0].PostOffice;
+
+let district =
+postOffices[0].District;
+
+let state =
+postOffices[0].State;
+
+let validDistricts = [
+"Mandsaur",
+"Neemuch",
+"Ratlam"
+];
+
+if(!validDistricts.includes(district)){
+
+alert(
+"❌ केवल मंदसौर, नीमच और रतलाम क्षेत्र के लोग ही आवेदन कर सकते हैं।"
+);
+
+document.getElementById("pincode").value = "";
+
+document.getElementById("village").innerHTML =
+"<option>पहले सही पिन कोड डालें</option>";
+
+document.getElementById("areaBox").style.display =
+"none";
+
+return;
+
+}
+
+document.getElementById("areaBox").style.display =
+"block";
+
+document.getElementById("areaBox").innerHTML =
+
+`
+🏙 जिला: ${district}<br>
+🗺 राज्य: ${state}
+`;
+
+let districtSelect =
+document.getElementById("district");
+
+districtSelect.value = district;
+
+let villageSelect =
+document.getElementById("village");
+
+villageSelect.innerHTML = "";
+
+postOffices.forEach((office)=>{
+
+let option =
+document.createElement("option");
+
+option.value = office.Name;
+
+option.text = office.Name;
+
+villageSelect.appendChild(option);
+
+});
+
+}
+
+window.submitForm = async function(){
+
+let name =
+document.getElementById("name").value.trim();
+
+let phone =
+document.getElementById("phone").value.trim();
+
+let email =
+document.getElementById("email").value.trim();
+
+let village =
+document.getElementById("village").value;
+
+let district =
+document.getElementById("district").value;
+
+let tehsil =
+document.getElementById("tehsil").value;
+
+let pincode =
+document.getElementById("pincode").value.trim();
+
+let knowledge =
+document.getElementById("knowledge").value;
+
+let info =
+document.getElementById("info").value.trim();
+
+if(name.length < 3){
+
+alert("❌ सही नाम लिखें");
+
+return;
+
+}
+
+if(phone.length != 10){
+
+alert("❌ सही मोबाइल नंबर डालें");
+
+return;
+
+}
+
+if(pincode.length != 6){
+
+alert("❌ सही पिन कोड डालें");
+
+return;
+
+}
+
+if(village == "पहले पिन कोड डालें"){
+
+alert("❌ पहले सही पिन कोड डालें");
+
+return;
+
+}
+
+let uniqueId =
+"DHAKAD" + Math.floor(1000 + Math.random() * 9000);
+
+let message =
+`☀️ NEW SOLAR PARTNER LEAD
+
+🆔 ID: ${uniqueId}
+
+👤 Name: ${name}
+
+📱 Mobile: +91${phone}
+
+📧 Email: ${email}
+
+🏡 Village: ${village}
+
+🏙 District: ${district}
+
+📍 Tehsil: ${tehsil}
+
+📮 Pincode: ${pincode}
+
+🎓 Knowledge: ${knowledge}
+
+📝 Info:
+${info}`;
+
+let botToken =
+"8715114307:AAEJ1juvhlFNl1w-cTz_vlk9-O1WQd5Qsis";
+
+let chatId =
+"2028994149";
+
+let url =
+`https://api.telegram.org/bot${botToken}/sendMessage`;
+
+await fetch(url,{
+
+method:"POST",
+
+headers:{
+"Content-Type":"application/json"
+},
+
+body:JSON.stringify({
+
+chat_id:chatId,
+
+text:message
+
+})
+
+});
+
+document.getElementById("resultBox").style.display =
+"block";
+
+document.getElementById("resultBox").innerHTML =
+
+`
+✅ आपका Application सफलतापूर्वक Submit हो गया है।<br><br>
+
+🆔 आपका Reference ID:<br>
+<b>${uniqueId}</b><br><br>
+
+📞 हमारी टीम 2 से 3 घंटे के अंदर आपसे संपर्क करेगी।
+`;
+
+document.getElementById("name").value = "";
+document.getElementById("phone").value = "";
+document.getElementById("email").value = "";
+document.getElementById("pincode").value = "";
+document.getElementById("info").value = "";
+
+document.getElementById("village").innerHTML =
+"<option>पहले पिन कोड डालें</option>";
+
+document.getElementById("areaBox").style.display =
+"none";
+
+}
+
+</script>
+
+</body>
+  </html>
